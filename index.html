@@ -593,6 +593,17 @@
       max-width: none;
     }
   }
+  /* Länkarna i mitten av heron, större text (Denisa 15/12 2026) */
+  .hero-promo { justify-content: center; align-items: center; }
+  .hero-promo__content { text-align: center; margin: 0 auto; max-width: 900px; padding: 120px 32px 80px; }
+  .hero-promo__links { justify-content: center; gap: 18px 44px; }
+  .hero-promo__link { font-size: 1.35rem; border-bottom-width: 2px; padding-bottom: 4px; text-shadow: 0 1px 12px rgba(0,0,0,.35); }
+  @media (max-width: 768px) {
+    .hero-promo { align-items: center; }
+    .hero-promo__content { padding: 80px 24px 0; }
+    .hero-promo__links { flex-direction: column; align-items: center; gap: 22px; }
+    .hero-promo__link { font-size: 1.25rem; }
+  }
 </style>
 
 
